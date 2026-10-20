@@ -13,7 +13,6 @@
 #include <sys/syscall.h>
 #endif
 
-/* Small ranges are sorted without creating more threads. */
 #define PARALLEL_THRESHOLD 2048
 
 struct context {
@@ -38,7 +37,6 @@ static void check_pthread(int error, const char *operation)
 {
     if (error != 0) {
         fprintf(stderr, "%s: %s\n", operation, strerror(error));
-        /* Synchronization is broken: terminate without freeing live data. */
         exit(EXIT_FAILURE);
     }
 }
@@ -138,7 +136,6 @@ static int sort_range(struct task *task)
 {
     struct context *context = task->context;
     if (task->budget == 1 || task->end - task->begin < PARALLEL_THRESHOLD) {
-        /* Demonstration only; disabled in all benchmarks. */
         if (context->hold_seconds != 0) {
             struct timespec delay = {(time_t)context->hold_seconds, 0};
             while (nanosleep(&delay, &delay) == -1) {
@@ -166,7 +163,6 @@ static int sort_range(struct task *task)
     }
 
     int right_error = sort_range(&right);
-    /* Join even when the right branch failed. left stays alive until here. */
     check_pthread(pthread_join(thread, NULL), "pthread_join");
     if (left.error != 0) {
         return left.error;
