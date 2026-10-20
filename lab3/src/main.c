@@ -67,7 +67,6 @@ int main(int argc, char **argv)
             goto cleanup;
         }
     }
-    /* A checksum helps compare runs; tests also compare every element. */
     uint64_t checksum = 0;
     for (size_t i = 0; i < count; ++i) {
         checksum = checksum * UINT64_C(31) + (uint32_t)array[i];
