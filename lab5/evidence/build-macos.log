@@ -1,0 +1,8 @@
+Darwin arm64
+Apple clang version 21.0.0 (clang-2100.3.34.2)
+rm -rf build
+mkdir -p build
+cc -D_POSIX_C_SOURCE=200809L -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror  -fPIC -dynamiclib -Wl,-install_name,@rpath/libimpl1.dylib src/impl1.c -lm -o build/libimpl1.dylib
+cc -D_POSIX_C_SOURCE=200809L -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror  src/linked.c src/commands.c -Lbuild -limpl1 -Wl,-rpath,@loader_path -o build/linked
+cc -D_POSIX_C_SOURCE=200809L -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror  -fPIC -dynamiclib -Wl,-install_name,@rpath/libimpl2.dylib src/impl2.c -lm -o build/libimpl2.dylib
+cc -D_POSIX_C_SOURCE=200809L -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror  '-DLIBEXT=".dylib"' src/runtime.c src/commands.c  -o build/runtime

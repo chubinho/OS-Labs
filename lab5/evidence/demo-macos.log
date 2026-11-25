@@ -1,0 +1,25 @@
+$ ./build/linked
+1 0 3.14159265 1
+2 48 18
+1.77074993
+6
+$ ./build/runtime
+1 0 3.14159265 1
+2 48 18
+0
+1 0 3.14159265 1
+2 48 18
+0
+1 0 3.14159265 1
+1.77074993
+6
+Implementation: 2
+1.83131921
+6
+Implementation: 1
+1.77074993
+
+PASS: 250 GCF results compared with math.gcd
+PASS: 12 integrals, including reversed/empty interval and partial final step
+PASS: invalid commands, unrepresentable grid and last line without newline
+PASS: previous implementation remains active if loading the replacement fails
