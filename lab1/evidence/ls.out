@@ -1,0 +1,24 @@
+total 68
+drwxr-xr-x   1 root root 4096 Dec 17 04:14 .
+drwxr-xr-x   1 root root 4096 Dec 17 04:14 ..
+-rwxr-xr-x   1 root root    0 Dec 17 04:14 .dockerenv
+lrwxrwxrwx   1 root root    7 Apr 22  2024 bin -> usr/bin
+drwxr-xr-x   2 root root 4096 Apr 22  2024 boot
+drwxr-xr-x   9 root root  288 Dec  6 18:15 course
+drwxr-xr-x   5 root root  340 Dec 17 04:14 dev
+drwxr-xr-x   1 root root 4096 Dec 17 04:15 etc
+drwxr-xr-x   3 root root 4096 Sep 11 02:12 home
+drwxr-xr-x   4 root root  128 Dec 17 04:14 lab1
+lrwxrwxrwx   1 root root    7 Apr 22  2024 lib -> usr/lib
+drwxr-xr-x   2 root root 4096 Sep 11 02:06 media
+drwxr-xr-x   2 root root 4096 Sep 11 02:06 mnt
+drwxr-xr-x   2 root root 4096 Sep 11 02:06 opt
+dr-xr-xr-x 239 root root    0 Dec 17 04:14 proc
+drwx------   2 root root 4096 Sep 11 02:12 root
+drwxr-xr-x   4 root root 4096 Sep 11 02:12 run
+lrwxrwxrwx   1 root root    8 Apr 22  2024 sbin -> usr/sbin
+drwxr-xr-x   2 root root 4096 Sep 11 02:06 srv
+dr-xr-xr-x  11 root root    0 Dec 17 04:13 sys
+drwxrwxrwt   1 root root 4096 Dec 17 04:15 tmp
+drwxr-xr-x   1 root root 4096 Sep 11 02:06 usr
+drwxr-xr-x   1 root root 4096 Sep 11 02:12 var

@@ -1,0 +1,12 @@
+[controller PID=1072] IPC=/tmp/osi-E5znCF
+[worker PID=1076 TID=1079] token=1 calculator
+[worker PID=1076 TID=1076] token=1 reactor
+Ok: 1076
+[worker PID=1080 TID=1080] token=2 reactor
+[worker PID=1080 TID=1083] token=2 calculator
+Ok: 1080
+Ok:20: 5
+Ok:10: 4294967294
+[controller PID=1072] reaped id=20 PID=1080 exit=0
+Ok
+[controller PID=1072] reaped id=10 PID=1076 exit=0

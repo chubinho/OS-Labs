@@ -1,0 +1,1813 @@
+1092  execve("./build/controller", ["./build/controller"], 0xffffffe18948 /* 6 vars */) = 0
+1092  rt_sigaction(SIGINT, {sa_handler=0xaaaabcc64130, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1092  rt_sigaction(SIGTERM, {sa_handler=0xaaaabcc64130, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1092  epoll_ctl(5, EPOLL_CTL_ADD, 4, {events=0, data={u32=3693498000, u64=187650814660240}}) = 0
+1092  epoll_ctl(5, EPOLL_CTL_MOD, 4, {events=EPOLLIN, data={u32=3693498000, u64=187650814660240}}) = 0
+1092  rt_sigaction(SIGRT_1, {sa_handler=0xffffa8c426a0, sa_mask=[], sa_flags=SA_ONSTACK|SA_RESTART|SA_SIGINFO}, NULL, 8) = 0
+1092  rt_sigprocmask(SIG_UNBLOCK, [RTMIN RT_1], NULL, 8) = 0
+1092  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1092  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffffa836eff0, parent_tid=0xffffa836eff0, exit_signal=0, stack=0xffffa7b60000, stack_size=0x80e7e0, tls=0xffffa836f660}, 88) = -1 ENOSYS (Function not implemented)
+1092  clone(child_stack=0xffffa836e7e0, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, parent_tid=[1093], tls=0xffffa836f660, child_tidptr=0xffffa836eff0) = 1093
+1092  rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+1093  rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+1093  rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1], NULL, 8) = 0
+1092  epoll_ctl(7, EPOLL_CTL_ADD, 6, {events=0, data={u32=3693499744, u64=187650814661984}}) = 0
+1092  epoll_ctl(7, EPOLL_CTL_MOD, 6, {events=EPOLLIN, data={u32=3693499744, u64=187650814661984}}) = 0
+1092  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1092  clone(child_stack=0xffffa7b5e7e0, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, parent_tid=[1094], tls=0xffffa7b5f660, child_tidptr=0xffffa7b5eff0) = 1094
+1092  rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+1094  rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+1094  rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1], NULL, 8) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 9
+1092  bind(9, {sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/control"}, 25) = 0
+1092  listen(9, 100)                    = 0
+1092  getsockname(9, {sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/control"}, [128 => 26]) = 0
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1092  clone(child_stack=0xffffa734e7e0, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, parent_tid=[1095], tls=0xffffa734f660, child_tidptr=0xffffa734eff0) = 1095
+1092  rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_ADD, 9, {events=0, data={u32=2684357488, u64=281473366100848}} <unfinished ...>
+1092  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1095  rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+1094  <... epoll_ctl resumed>)          = 0
+1095  <... rt_sigprocmask resumed>NULL, 8) = 0
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 9, {events=EPOLLIN, data={u32=2684357488, u64=281473366100848}} <unfinished ...>
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1094  <... epoll_ctl resumed>)          = 0
+1095  <... ppoll resumed>)              = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=24999375})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1092  clone3({flags=CLONE_VM|CLONE_VFORK|CLONE_CLEAR_SIGHAND, exit_signal=SIGCHLD, stack=0xffffa8bb7000, stack_size=0x9000}, 88 <unfinished ...>
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1092  <... clone3 resumed>)             = -1 ENOSYS (Function not implemented)
+1092  clone(child_stack=0xffffa8bc0000, flags=CLONE_VM|CLONE_VFORK|SIGCHLD <unfinished ...>
+1096  rt_sigprocmask(SIG_BLOCK, NULL, ~[KILL STOP], 8) = 0
+1096  rt_sigaction(SIGHUP, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGINT, NULL, {sa_handler=0xaaaabcc64130, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1096  rt_sigaction(SIGQUIT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGILL, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGTRAP, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGABRT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGBUS, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGFPE, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGUSR1, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGSEGV, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGUSR2, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGALRM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGTERM, NULL, {sa_handler=0xaaaabcc64130, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1096  rt_sigaction(SIGSTKFLT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGCHLD, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGCONT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGTSTP, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGTTIN, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGTTOU, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGURG, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGXCPU, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGXFSZ, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGVTALRM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGPROF, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGWINCH, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGIO, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGPWR, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGSYS, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRTMIN, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1096  rt_sigaction(SIGRT_1, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1096  rt_sigaction(SIGRT_2, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_3, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_4, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_5, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_6, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_7, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_8, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_9, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_10, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_11, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_12, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_13, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_14, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_15, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_16, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_17, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_18, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_19, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_20, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_21, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_22, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_23, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_24, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_25, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_26, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_27, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_28, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_29, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_30, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_31, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigaction(SIGRT_32, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1096  rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+1096  execve("./build/worker", ["./build/worker", "/tmp/osi-m2xe5Z", "1", "1092"], 0xfffff8fa9478 /* 6 vars */ <unfinished ...>
+1092  <... clone resumed>)              = 1096
+1092  rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+1096  <... execve resumed>)             = 0
+1092  <... rt_sigprocmask resumed>NULL, 8) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  rt_sigaction(SIGINT, {sa_handler=0xaaaabba223f0, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1096  rt_sigaction(SIGTERM, {sa_handler=0xaaaabba223f0, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1096  epoll_ctl(5, EPOLL_CTL_ADD, 4, {events=0, data={u32=4197891664, u64=187651319053904}}) = 0
+1096  epoll_ctl(5, EPOLL_CTL_MOD, 4, {events=EPOLLIN, data={u32=4197891664, u64=187651319053904}}) = 0
+1096  rt_sigaction(SIGRT_1, {sa_handler=0xffffbd9426a0, sa_mask=[], sa_flags=SA_ONSTACK|SA_RESTART|SA_SIGINFO}, NULL, 8) = 0
+1096  rt_sigprocmask(SIG_UNBLOCK, [RTMIN RT_1], NULL, 8) = 0
+1096  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1096  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffffbd06eff0, parent_tid=0xffffbd06eff0, exit_signal=0, stack=0xffffbc860000, stack_size=0x80e7e0, tls=0xffffbd06f660}, 88) = -1 ENOSYS (Function not implemented)
+1096  clone(child_stack=0xffffbd06e7e0, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, parent_tid=[1097], tls=0xffffbd06f660, child_tidptr=0xffffbd06eff0) = 1097
+1096  rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+1097  rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+1096  <... rt_sigprocmask resumed>NULL, 8) = 0
+1097  <... rt_sigprocmask resumed>NULL, 8) = 0
+1097  rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1], NULL, 8) = 0
+1096  epoll_ctl(7, EPOLL_CTL_ADD, 6, {events=0, data={u32=4197893408, u64=187651319055648}}) = 0
+1096  epoll_ctl(7, EPOLL_CTL_MOD, 6, {events=EPOLLIN, data={u32=4197893408, u64=187651319055648}}) = 0
+1096  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1096  clone(child_stack=0xffffbc85e7e0, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, parent_tid=[1098], tls=0xffffbc85f660, child_tidptr=0xffffbc85eff0) = 1098
+1096  rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+1098  rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+1096  <... rt_sigprocmask resumed>NULL, 8) = 0
+1098  <... rt_sigprocmask resumed>NULL, 8) = 0
+1098  rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1], NULL, 8) = 0
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 10
+1096  bind(10, {sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/node-1"}, 24) = 0
+1096  listen(10, 100)                   = 0
+1096  getsockname(10, {sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/node-1"}, [128 => 25]) = 0
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1098  epoll_ctl(7, EPOLL_CTL_ADD, 10, {events=0, data={u32=3019901808, u64=281473701645168}}) = 0
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN, data={u32=3019901808, u64=281473701645168}}) = 0
+1098  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 11
+1096  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1096  clone(child_stack=0xffffbc04e7e0, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID <unfinished ...>
+1098  connect(11, {sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/control"}, 25 <unfinished ...>
+1096  <... clone resumed>, parent_tid=[1099], tls=0xffffbc04f660, child_tidptr=0xffffbc04eff0) = 1099
+1098  <... connect resumed>)            = 0
+1096  rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_ADD, 11, {events=0, data={u32=3019903456, u64=281473701646816}} <unfinished ...>
+1094  accept4(9, NULL, NULL, SOCK_CLOEXEC <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1096  <... rt_sigprocmask resumed>NULL, 8) = 0
+1099  rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+1098  getsockopt(11, SOL_SOCKET, SO_ERROR,  <unfinished ...>
+1094  <... accept4 resumed>)            = 10
+1099  <... rt_sigprocmask resumed>NULL, 8) = 0
+1098  <... getsockopt resumed>[0], [4]) = 0
+1094  getsockname(10,  <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_DEL, 11, 0xffffb40011e8 <unfinished ...>
+1094  <... getsockname resumed>{sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/control"}, [128 => 26]) = 0
+1098  <... epoll_ctl resumed>)          = 0
+1094  getpeername(10,  <unfinished ...>
+1098  getsockname(11,  <unfinished ...>
+1094  <... getpeername resumed>{sa_family=AF_UNIX}, [128 => 2]) = 0
+1098  <... getsockname resumed>{sa_family=AF_UNIX}, [128 => 2]) = 0
+1094  getpeername(10,  <unfinished ...>
+1098  getpeername(11,  <unfinished ...>
+1094  <... getpeername resumed>{sa_family=AF_UNIX}, [128 => 2]) = 0
+1098  <... getpeername resumed>{sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/control"}, [128 => 26]) = 0
+1094  getsockopt(10, SOL_SOCKET, SO_PEERCRED,  <unfinished ...>
+1098  getsockopt(11, SOL_SOCKET, SO_PEERCRED,  <unfinished ...>
+1094  <... getsockopt resumed>{pid=1096, uid=0, gid=0}, [12]) = 0
+1098  <... getsockopt resumed>{pid=1092, uid=0, gid=0}, [12]) = 0
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=9, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1098  epoll_ctl(7, EPOLL_CTL_ADD, 11, {events=0, data={u32=3019905664, u64=281473701649024}}) = 0
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=3019905664, u64=281473701649024}}) = 0
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=3019905664, u64=281473701649024}}) = 0
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  recvfrom(11,  <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1098  <... recvfrom resumed>0xffffb4001988, 12, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1098  sendto(11, "\377\0\0\0\0\0\0\0\6\177", 10, 0, NULL, 0 <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_ADD, 10, {events=0, data={u32=2684361264, u64=281473366104624}} <unfinished ...>
+1098  <... sendto resumed>)             = 10
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=3019905664, u64=281473701649024}} <unfinished ...>
+1094  <... epoll_ctl resumed>)          = 0
+1098  <... epoll_ctl resumed>)          = 0
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN, data={u32=2684361264, u64=281473366104624}}) = 0
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN|EPOLLOUT, data={u32=2684361264, u64=281473366104624}} <unfinished ...>
+1096  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1094  <... epoll_ctl resumed>)          = 0
+1094  recvfrom(10, "\377\0\0\0\0\0\0\0\6\177", 12, 0, NULL, NULL) = 10
+1094  recvfrom(10,  <unfinished ...>
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  <... recvfrom resumed>0xffffa0001332, 2, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  sendto(10, "\377\0\0\0\0\0\0\0\1\177\3", 11, 0, NULL, 0) = 11
+1098  recvfrom(11,  <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN, data={u32=2684361264, u64=281473366104624}} <unfinished ...>
+1098  <... recvfrom resumed>"\377\0\0\0\0\0\0\0\1\177\3", 12, 0, NULL, NULL) = 11
+1094  <... epoll_ctl resumed>)          = 0
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=3019905664, u64=281473701649024}}) = 0
+1098  recvfrom(11, 0xffffb4001993, 53, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1098  sendto(11, "\3\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 54, 0, NULL, 0) = 54
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=3019905664, u64=281473701649024}} <unfinished ...>
+1094  recvfrom(10,  <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1094  <... recvfrom resumed>"\3\1", 2, 0, NULL, NULL) = 2
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN|EPOLLOUT, data={u32=2684361264, u64=281473366104624}}) = 0
+1094  recvfrom(10, "NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 52, 0, NULL, NULL) = 52
+1094  recvfrom(10, 0xffffa0003be8, 8192, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1094  sendto(10, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, 0) = 53
+1098  recvfrom(11, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, NULL) = 53
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=3019905664, u64=281473701649024}} <unfinished ...>
+1094  sendto(10, "\4)\5READY\vSocket-Type\0\0\0\6ROUTER\10Identity\0\0\0\0", 43, 0, NULL, 0 <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1094  <... sendto resumed>)             = 43
+1098  recvfrom(11, "\4)\5READY\vSocket-Type\0\0\0\6ROUTER\10Identity\0\0\0\0", 8192, 0, NULL, NULL) = 43
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN, data={u32=2684361264, u64=281473366104624}} <unfinished ...>
+1098  sendto(11, "\4.\5READY\vSocket-Type\0\0\0\6DEALER\10Identity\0\0\0\5n\1\0\0\0\0 \1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 82, 0, NULL, 0 <unfinished ...>
+1094  <... epoll_ctl resumed>)          = 0
+1098  <... sendto resumed>)             = 82
+1094  recvfrom(10,  <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=3019905664, u64=281473701649024}} <unfinished ...>
+1094  <... recvfrom resumed>"\4.\5READY\vSocket-Type\0\0\0\6DEALER\10Identity\0\0\0\5n\1\0\0\0\0 \1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 82
+1098  <... epoll_ctl resumed>)          = 0
+1092  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=4890542})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN|EPOLLOUT, data={u32=2684361264, u64=281473366104624}} <unfinished ...>
+1092  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1094  <... epoll_ctl resumed>)          = 0
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN, data={u32=2684361264, u64=281473366104624}} <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  <... epoll_ctl resumed>)          = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=5000000}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=4951041})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1092  clone3({flags=CLONE_VM|CLONE_VFORK|CLONE_CLEAR_SIGHAND, exit_signal=SIGCHLD, stack=0xffffa8bb7000, stack_size=0x9000}, 88) = -1 ENOSYS (Function not implemented)
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  clone(child_stack=0xffffa8bc0000, flags=CLONE_VM|CLONE_VFORK|SIGCHLD <unfinished ...>
+1094  <... ppoll resumed>)              = 0 (Timeout)
+1100  rt_sigprocmask(SIG_BLOCK, NULL, ~[KILL STOP], 8) = 0
+1100  rt_sigaction(SIGHUP, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGINT, NULL, {sa_handler=0xaaaabcc64130, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1100  rt_sigaction(SIGQUIT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGILL, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGTRAP, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGABRT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGBUS, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGFPE, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGUSR1, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGSEGV, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGUSR2, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGALRM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGTERM, NULL, {sa_handler=0xaaaabcc64130, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1100  rt_sigaction(SIGSTKFLT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGCHLD, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGCONT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGTSTP, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGTTIN, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGTTOU, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGURG, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGXCPU, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGXFSZ, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGVTALRM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGPROF, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGWINCH, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGIO, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGPWR, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGSYS, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRTMIN, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1100  rt_sigaction(SIGRT_1, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1100  rt_sigaction(SIGRT_2, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_3, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_4, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_5, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_6, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_7, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_8, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_9, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_10, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_11, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_12, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_13, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_14, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_15, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_16, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_17, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_18, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_19, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_20, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_21, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_22, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_23, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_24, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_25, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_26, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_27, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_28, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_29, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_30, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_31, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigaction(SIGRT_32, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1100  rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+1100  execve("./build/worker", ["./build/worker", "/tmp/osi-m2xe5Z", "2", "1092"], 0xfffff8fa9478 /* 6 vars */ <unfinished ...>
+1092  <... clone resumed>)              = 1100
+1100  <... execve resumed>)             = 0
+1092  rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1100  rt_sigaction(SIGINT, {sa_handler=0xaaaae0a423f0, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1100  rt_sigaction(SIGTERM, {sa_handler=0xaaaae0a423f0, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1100  epoll_ctl(5, EPOLL_CTL_ADD, 4, {events=0, data={u32=481754704, u64=187651897884240}}) = 0
+1100  epoll_ctl(5, EPOLL_CTL_MOD, 4, {events=EPOLLIN, data={u32=481754704, u64=187651897884240}}) = 0
+1100  rt_sigaction(SIGRT_1, {sa_handler=0xffffa4d326a0, sa_mask=[], sa_flags=SA_ONSTACK|SA_RESTART|SA_SIGINFO}, NULL, 8) = 0
+1100  rt_sigprocmask(SIG_UNBLOCK, [RTMIN RT_1], NULL, 8) = 0
+1100  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1100  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffffa445eff0, parent_tid=0xffffa445eff0, exit_signal=0, stack=0xffffa3c50000, stack_size=0x80e7e0, tls=0xffffa445f660}, 88) = -1 ENOSYS (Function not implemented)
+1100  clone(child_stack=0xffffa445e7e0, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, parent_tid=[1104], tls=0xffffa445f660, child_tidptr=0xffffa445eff0) = 1104
+1100  rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+1104  rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+1100  <... rt_sigprocmask resumed>NULL, 8) = 0
+1104  <... rt_sigprocmask resumed>NULL, 8) = 0
+1104  rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1], NULL, 8) = 0
+1100  epoll_ctl(7, EPOLL_CTL_ADD, 6, {events=0, data={u32=481756448, u64=187651897885984}}) = 0
+1100  epoll_ctl(7, EPOLL_CTL_MOD, 6, {events=EPOLLIN, data={u32=481756448, u64=187651897885984}}) = 0
+1100  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1100  clone(child_stack=0xffffa3c4e7e0, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, parent_tid=[1105], tls=0xffffa3c4f660, child_tidptr=0xffffa3c4eff0) = 1105
+1100  rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+1105  rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+1100  <... rt_sigprocmask resumed>NULL, 8) = 0
+1105  <... rt_sigprocmask resumed>NULL, 8) = 0
+1105  rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1], NULL, 8) = 0
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  wait4(1100, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 10
+1100  bind(10, {sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/node-2"}, 24) = 0
+1100  listen(10, 100)                   = 0
+1100  getsockname(10, {sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/node-2"}, [128 => 25]) = 0
+1105  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1105  epoll_ctl(7, EPOLL_CTL_ADD, 10, {events=0, data={u32=2617248624, u64=281473298991984}}) = 0
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN, data={u32=2617248624, u64=281473298991984}}) = 0
+1105  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0 <unfinished ...>
+1100  rt_sigprocmask(SIG_BLOCK, ~[],  <unfinished ...>
+1105  <... socket resumed>)             = 11
+1100  <... rt_sigprocmask resumed>[], 8) = 0
+1100  clone(child_stack=0xffffa343e7e0, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID <unfinished ...>
+1105  connect(11, {sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/control"}, 25 <unfinished ...>
+1100  <... clone resumed>, parent_tid=[1106], tls=0xffffa343f660, child_tidptr=0xffffa343eff0) = 1106
+1105  <... connect resumed>)            = 0
+1100  rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+1105  epoll_ctl(7, EPOLL_CTL_ADD, 11, {events=0, data={u32=2617250272, u64=281473298993632}} <unfinished ...>
+1106  rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+1100  <... rt_sigprocmask resumed>NULL, 8) = 0
+1094  accept4(9, NULL, NULL, SOCK_CLOEXEC <unfinished ...>
+1106  <... rt_sigprocmask resumed>NULL, 8) = 0
+1105  <... epoll_ctl resumed>)          = 0
+1094  <... accept4 resumed>)            = 11
+1105  getsockopt(11, SOL_SOCKET, SO_ERROR,  <unfinished ...>
+1094  getsockname(11,  <unfinished ...>
+1105  <... getsockopt resumed>[0], [4]) = 0
+1094  <... getsockname resumed>{sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/control"}, [128 => 26]) = 0
+1105  epoll_ctl(7, EPOLL_CTL_DEL, 11, 0xffff9c0011e8 <unfinished ...>
+1094  getpeername(11,  <unfinished ...>
+1105  <... epoll_ctl resumed>)          = 0
+1094  <... getpeername resumed>{sa_family=AF_UNIX}, [128 => 2]) = 0
+1105  getsockname(11,  <unfinished ...>
+1094  getpeername(11,  <unfinished ...>
+1105  <... getsockname resumed>{sa_family=AF_UNIX}, [128 => 2]) = 0
+1094  <... getpeername resumed>{sa_family=AF_UNIX}, [128 => 2]) = 0
+1105  getpeername(11,  <unfinished ...>
+1094  getsockopt(11, SOL_SOCKET, SO_PEERCRED,  <unfinished ...>
+1105  <... getpeername resumed>{sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/control"}, [128 => 26]) = 0
+1094  <... getsockopt resumed>{pid=1100, uid=0, gid=0}, [12]) = 0
+1105  getsockopt(11, SOL_SOCKET, SO_PEERCRED, {pid=1092, uid=0, gid=0}, [12]) = 0
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=9, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1105  epoll_ctl(7, EPOLL_CTL_ADD, 11, {events=0, data={u32=2617252480, u64=281473298995840}}) = 0
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=2617252480, u64=281473298995840}}) = 0
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=2617252480, u64=281473298995840}}) = 0
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1105  recvfrom(11,  <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1105  <... recvfrom resumed>0xffff9c001988, 12, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1094  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1105  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1100  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1105  <... ppoll resumed>)              = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_ADD, 11, {events=0, data={u32=2684428608, u64=281473366171968}} <unfinished ...>
+1105  sendto(11, "\377\0\0\0\0\0\0\0\6\177", 10, 0, NULL, 0 <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1105  <... sendto resumed>)             = 10
+1094  <... epoll_ctl resumed>)          = 0
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=2617252480, u64=281473298995840}} <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=2684428608, u64=281473366171968}} <unfinished ...>
+1105  <... epoll_ctl resumed>)          = 0
+1094  <... epoll_ctl resumed>)          = 0
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=2684428608, u64=281473366171968}} <unfinished ...>
+1100  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1094  <... epoll_ctl resumed>)          = 0
+1094  recvfrom(11, "\377\0\0\0\0\0\0\0\6\177", 12, 0, NULL, NULL) = 10
+1094  recvfrom(11,  <unfinished ...>
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  <... recvfrom resumed>0xffffa0011a42, 2, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  sendto(11, "\377\0\0\0\0\0\0\0\1\177\3", 11, 0, NULL, 0) = 11
+1105  recvfrom(11,  <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=2684428608, u64=281473366171968}} <unfinished ...>
+1105  <... recvfrom resumed>"\377\0\0\0\0\0\0\0\1\177\3", 12, 0, NULL, NULL) = 11
+1094  <... epoll_ctl resumed>)          = 0
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=2617252480, u64=281473298995840}}) = 0
+1105  recvfrom(11, 0xffff9c001993, 53, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1105  sendto(11, "\3\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 54, 0, NULL, 0) = 54
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=2617252480, u64=281473298995840}} <unfinished ...>
+1094  recvfrom(11,  <unfinished ...>
+1105  <... epoll_ctl resumed>)          = 0
+1094  <... recvfrom resumed>"\3\1", 2, 0, NULL, NULL) = 2
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=2684428608, u64=281473366171968}}) = 0
+1094  recvfrom(11, "NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 52, 0, NULL, NULL) = 52
+1094  recvfrom(11, 0xffffa0014248, 8192, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1094  sendto(11, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, 0) = 53
+1105  recvfrom(11, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, NULL) = 53
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=2617252480, u64=281473298995840}} <unfinished ...>
+1094  sendto(11, "\4)\5READY\vSocket-Type\0\0\0\6ROUTER\10Identity\0\0\0\0", 43, 0, NULL, 0 <unfinished ...>
+1105  <... epoll_ctl resumed>)          = 0
+1094  <... sendto resumed>)             = 43
+1105  recvfrom(11, "\4)\5READY\vSocket-Type\0\0\0\6ROUTER\10Identity\0\0\0\0", 8192, 0, NULL, NULL) = 43
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=2684428608, u64=281473366171968}} <unfinished ...>
+1105  sendto(11, "\4.\5READY\vSocket-Type\0\0\0\6DEALER\10Identity\0\0\0\5n\2\0\0\0\0 \1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 82, 0, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1094  <... epoll_ctl resumed>)          = 0
+1105  <... sendto resumed>)             = 82
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  recvfrom(11,  <unfinished ...>
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=2617252480, u64=281473298995840}} <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1105  <... epoll_ctl resumed>)          = 0
+1094  <... recvfrom resumed>"\4.\5READY\vSocket-Type\0\0\0\6DEALER\10Identity\0\0\0\5n\2\0\0\0\0 \1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 82
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=4561958})
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=2684428608, u64=281473366171968}} <unfinished ...>
+1092  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1094  <... epoll_ctl resumed>)          = 0
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=2684428608, u64=281473366171968}} <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  <... epoll_ctl resumed>)          = 0
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  wait4(1096,  <unfinished ...>
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  <... wait4 resumed>0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  wait4(1100,  <unfinished ...>
+1094  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  <... wait4 resumed>0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096,  <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  <... wait4 resumed>0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  wait4(1100,  <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  <... wait4 resumed>0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  wait4(1100, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  wait4(1100, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1095  <... ppoll resumed>)              = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=24456125})
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  wait4(1100, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1094  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN|EPOLLOUT, data={u32=2684361264, u64=281473366104624}}) = 0
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  sendto(10, "\0 \2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\0\0\0\0\0\0\0", 34, 0, NULL, 0 <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1094  <... sendto resumed>)             = 34
+1098  recvfrom(11,  <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=2684428608, u64=281473366171968}} <unfinished ...>
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... recvfrom resumed>"\0 \2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 34
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1094  <... epoll_ctl resumed>)          = 0
+1094  sendto(11, "\0 \2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\0\0\0\0\0\0\0", 34, 0, NULL, 0 <unfinished ...>
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  <... sendto resumed>)             = 34
+1105  recvfrom(11,  <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1096  <... ppoll resumed>)              = 1 ([{fd=9, revents=POLLIN}], left {tv_sec=0, tv_nsec=1231583})
+1105  <... recvfrom resumed>"\0 \2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 34
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 1 ([{fd=9, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1100  <... ppoll resumed>)              = 1 ([{fd=9, revents=POLLIN}], left {tv_sec=0, tv_nsec=9999542})
+1094  <... ppoll resumed>)              = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=9, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN, data={u32=2684361264, u64=281473366104624}}) = 0
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=2684428608, u64=281473366171968}} <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1094  <... epoll_ctl resumed>)          = 0
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1105  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1105  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=2617252480, u64=281473298995840}} <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1105  <... epoll_ctl resumed>)          = 0
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1105  sendto(11, "\0 \3\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 34, 0, NULL, 0) = 34
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=3019905664, u64=281473701649024}} <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1098  <... epoll_ctl resumed>)          = 0
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  recvfrom(11,  <unfinished ...>
+1105  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1098  sendto(11, "\0 \3\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 34, 0, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1105  <... ppoll resumed>)              = 0 (Timeout)
+1098  <... sendto resumed>)             = 34
+1094  <... recvfrom resumed>"\0 \3\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 34
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=2617252480, u64=281473298995840}} <unfinished ...>
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1105  <... epoll_ctl resumed>)          = 0
+1098  <... ppoll resumed>)              = 0 (Timeout)
+1092  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=7169583})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=3019905664, u64=281473701649024}}) = 0
+1094  recvfrom(10,  <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  <... recvfrom resumed>"\0 \3\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 34
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  wait4(1100, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=12, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=12, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=12, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=12, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1094  <... socket resumed>)             = 13
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  wait4(1100, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  connect(13, {sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/node-1"}, 24 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  <... connect resumed>)            = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1098  accept4(10, NULL, NULL, SOCK_CLOEXEC <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_ADD, 13, {events=0, data={u32=2684493184, u64=281473366236544}} <unfinished ...>
+1098  <... accept4 resumed>)            = 12
+1094  <... epoll_ctl resumed>)          = 0
+1098  getsockname(12,  <unfinished ...>
+1094  getsockopt(13, SOL_SOCKET, SO_ERROR,  <unfinished ...>
+1098  <... getsockname resumed>{sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/node-1"}, [128 => 25]) = 0
+1094  <... getsockopt resumed>[0], [4]) = 0
+1098  getpeername(12,  <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_DEL, 13, 0xffffa0021d88 <unfinished ...>
+1098  <... getpeername resumed>{sa_family=AF_UNIX}, [128 => 2]) = 0
+1094  <... epoll_ctl resumed>)          = 0
+1098  getpeername(12,  <unfinished ...>
+1094  getsockname(13,  <unfinished ...>
+1098  <... getpeername resumed>{sa_family=AF_UNIX}, [128 => 2]) = 0
+1094  <... getsockname resumed>{sa_family=AF_UNIX}, [128 => 2]) = 0
+1098  getsockopt(12, SOL_SOCKET, SO_PEERCRED, {pid=1092, uid=0, gid=0}, [12]) = 0
+1094  getpeername(13, {sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/node-1"}, [128 => 25]) = 0
+1094  getsockopt(13, SOL_SOCKET, SO_PEERCRED, {pid=1096, uid=0, gid=0}, [12]) = 0
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_ADD, 13, {events=0, data={u32=2684496464, u64=281473366239824}} <unfinished ...>
+1098  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1094  <... epoll_ctl resumed>)          = 0
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 13, {events=EPOLLIN, data={u32=2684496464, u64=281473366239824}}) = 0
+1098  epoll_ctl(7, EPOLL_CTL_ADD, 12, {events=0, data={u32=3019903312, u64=281473701646672}} <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 13, {events=EPOLLIN|EPOLLOUT, data={u32=2684496464, u64=281473366239824}} <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1094  <... epoll_ctl resumed>)          = 0
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=3019903312, u64=281473701646672}} <unfinished ...>
+1094  recvfrom(13,  <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1094  <... recvfrom resumed>0xffffa0022508, 12, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data={u32=3019903312, u64=281473701646672}}) = 0
+1098  recvfrom(12,  <unfinished ...>
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... recvfrom resumed>0xffffb4009038, 12, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1094  <... ppoll resumed>)              = 0 (Timeout)
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  sendto(13, "\377\0\0\0\0\0\0\0\1\177", 10, 0, NULL, 0) = 10
+1098  sendto(12, "\377\0\0\0\0\0\0\0\1\177", 10, 0, NULL, 0 <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 13, {events=EPOLLIN, data={u32=2684496464, u64=281473366239824}} <unfinished ...>
+1098  <... sendto resumed>)             = 10
+1094  <... epoll_ctl resumed>)          = 0
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=3019903312, u64=281473701646672}}) = 0
+1098  recvfrom(12, "\377\0\0\0\0\0\0\0\1\177", 12, 0, NULL, NULL) = 10
+1094  recvfrom(13,  <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data={u32=3019903312, u64=281473701646672}} <unfinished ...>
+1094  <... recvfrom resumed>"\377\0\0\0\0\0\0\0\1\177", 12, 0, NULL, NULL) = 10
+1098  <... epoll_ctl resumed>)          = 0
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 13, {events=EPOLLIN|EPOLLOUT, data={u32=2684496464, u64=281473366239824}} <unfinished ...>
+1098  recvfrom(12,  <unfinished ...>
+1094  <... epoll_ctl resumed>)          = 0
+1098  <... recvfrom resumed>0xffffb4009042, 2, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1094  recvfrom(13, 0xffffa0022512, 2, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1098  sendto(12, "\3", 1, 0, NULL, 0)   = 1
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=3019903312, u64=281473701646672}} <unfinished ...>
+1094  sendto(13, "\3", 1, 0, NULL, 0 <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1094  <... sendto resumed>)             = 1
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 13, {events=EPOLLIN, data={u32=2684496464, u64=281473366239824}} <unfinished ...>
+1098  recvfrom(12,  <unfinished ...>
+1094  <... epoll_ctl resumed>)          = 0
+1098  <... recvfrom resumed>"\3", 2, 0, NULL, NULL) = 1
+1094  recvfrom(13,  <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data={u32=3019903312, u64=281473701646672}} <unfinished ...>
+1094  <... recvfrom resumed>"\3", 2, 0, NULL, NULL) = 1
+1098  <... epoll_ctl resumed>)          = 0
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 13, {events=EPOLLIN|EPOLLOUT, data={u32=2684496464, u64=281473366239824}} <unfinished ...>
+1098  recvfrom(12,  <unfinished ...>
+1094  <... epoll_ctl resumed>)          = 0
+1098  <... recvfrom resumed>0xffffb4009043, 53, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1094  recvfrom(13, 0xffffa0022513, 53, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1098  sendto(12, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, 0) = 53
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=3019903312, u64=281473701646672}} <unfinished ...>
+1094  sendto(13, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, 0 <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1094  <... sendto resumed>)             = 53
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 13, {events=EPOLLIN, data={u32=2684496464, u64=281473366239824}} <unfinished ...>
+1098  recvfrom(12,  <unfinished ...>
+1094  <... epoll_ctl resumed>)          = 0
+1098  <... recvfrom resumed>"\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, NULL) = 53
+1094  recvfrom(13,  <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data={u32=3019903312, u64=281473701646672}} <unfinished ...>
+1094  <... recvfrom resumed>"\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, NULL) = 53
+1098  <... epoll_ctl resumed>)          = 0
+1098  recvfrom(12, 0xffffb400b7e8, 8192, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 13, {events=EPOLLIN|EPOLLOUT, data={u32=2684496464, u64=281473366239824}} <unfinished ...>
+1098  sendto(12, "\4\32\5READY\vSocket-Type\0\0\0\4PULL", 28, 0, NULL, 0 <unfinished ...>
+1094  <... epoll_ctl resumed>)          = 0
+1098  <... sendto resumed>)             = 28
+1094  recvfrom(13, "\4\32\5READY\vSocket-Type\0\0\0\4PULL", 8192, 0, NULL, NULL) = 28
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=3019903312, u64=281473701646672}}) = 0
+1094  sendto(13, "\4\32\5READY\vSocket-Type\0\0\0\4PUSH\0000\7\0\0\0\2\0\0\0\0\0\0\0\2\0\0\0\1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\2\0\0\0\3\0\0\0\4\0\0\0", 78, 0, NULL, 0) = 78
+1098  recvfrom(12, "\4\32\5READY\vSocket-Type\0\0\0\4PUSH\0000\7\0\0\0\2\0\0\0\0\0\0\0\2\0\0\0\1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\2\0\0\0\3\0\0\0\4\0\0\0", 8192, 0, NULL, NULL) = 78
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 13, {events=EPOLLIN, data={u32=2684496464, u64=281473366239824}}) = 0
+1096  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=2939417})
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data={u32=3019903312, u64=281473701646672}}) = 0
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=3019903312, u64=281473701646672}} <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=13, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1096  ppoll([{fd=13, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 1 ([{fd=13, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1098  <... socket resumed>)             = 14
+1098  connect(14, {sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/node-2"}, 24 <unfinished ...>
+1096  ppoll([{fd=13, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... connect resumed>)            = 0
+1105  accept4(10, NULL, NULL, SOCK_CLOEXEC <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1105  <... accept4 resumed>)            = 12
+1098  epoll_ctl(7, EPOLL_CTL_ADD, 14, {events=0, data={u32=3020002768, u64=281473701746128}} <unfinished ...>
+1105  getsockname(12,  <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1105  <... getsockname resumed>{sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/node-2"}, [128 => 25]) = 0
+1098  getsockopt(14, SOL_SOCKET, SO_ERROR,  <unfinished ...>
+1105  getpeername(12,  <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1105  <... getpeername resumed>{sa_family=AF_UNIX}, [128 => 2]) = 0
+1098  <... getsockopt resumed>[0], [4]) = 0
+1105  getpeername(12,  <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1105  <... getpeername resumed>{sa_family=AF_UNIX}, [128 => 2]) = 0
+1098  epoll_ctl(7, EPOLL_CTL_DEL, 14, 0xffffb40195d8 <unfinished ...>
+1105  getsockopt(12, SOL_SOCKET, SO_PEERCRED,  <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1105  <... getsockopt resumed>{pid=1096, uid=0, gid=0}, [12]) = 0
+1098  getsockname(14,  <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... getsockname resumed>{sa_family=AF_UNIX}, [128 => 2]) = 0
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1098  getpeername(14, {sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/node-2"}, [128 => 25]) = 0
+1098  getsockopt(14, SOL_SOCKET, SO_PEERCRED,  <unfinished ...>
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... getsockopt resumed>{pid=1100, uid=0, gid=0}, [12]) = 0
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1105  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1098  epoll_ctl(7, EPOLL_CTL_ADD, 14, {events=0, data={u32=3020004944, u64=281473701748304}}) = 0
+1105  epoll_ctl(7, EPOLL_CTL_ADD, 12, {events=0, data={u32=2617250128, u64=281473298993488}} <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 14, {events=EPOLLIN, data={u32=3020004944, u64=281473701748304}} <unfinished ...>
+1105  <... epoll_ctl resumed>)          = 0
+1098  <... epoll_ctl resumed>)          = 0
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=2617250128, u64=281473298993488}} <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 14, {events=EPOLLIN|EPOLLOUT, data={u32=3020004944, u64=281473701748304}} <unfinished ...>
+1105  <... epoll_ctl resumed>)          = 0
+1098  <... epoll_ctl resumed>)          = 0
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data={u32=2617250128, u64=281473298993488}} <unfinished ...>
+1098  recvfrom(14,  <unfinished ...>
+1105  <... epoll_ctl resumed>)          = 0
+1098  <... recvfrom resumed>0xffffb4019d58, 12, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1105  recvfrom(12, 0xffff9c009038, 12, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1105  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... ppoll resumed>)              = 0 (Timeout)
+1105  <... ppoll resumed>)              = 0 (Timeout)
+1098  sendto(14, "\377\0\0\0\0\0\0\0\1\177", 10, 0, NULL, 0 <unfinished ...>
+1105  sendto(12, "\377\0\0\0\0\0\0\0\1\177", 10, 0, NULL, 0 <unfinished ...>
+1098  <... sendto resumed>)             = 10
+1105  <... sendto resumed>)             = 10
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 14, {events=EPOLLIN, data={u32=3020004944, u64=281473701748304}} <unfinished ...>
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=2617250128, u64=281473298993488}} <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1105  <... epoll_ctl resumed>)          = 0
+1098  recvfrom(14,  <unfinished ...>
+1105  recvfrom(12,  <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1098  <... recvfrom resumed>"\377\0\0\0\0\0\0\0\1\177", 12, 0, NULL, NULL) = 10
+1105  <... recvfrom resumed>"\377\0\0\0\0\0\0\0\1\177", 12, 0, NULL, NULL) = 10
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 14, {events=EPOLLIN|EPOLLOUT, data={u32=3020004944, u64=281473701748304}} <unfinished ...>
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data={u32=2617250128, u64=281473298993488}} <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1105  <... epoll_ctl resumed>)          = 0
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1105  recvfrom(12,  <unfinished ...>
+1098  recvfrom(14,  <unfinished ...>
+1105  <... recvfrom resumed>0xffff9c009042, 2, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1098  <... recvfrom resumed>0xffffb4019d62, 2, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1105  sendto(12, "\3", 1, 0, NULL, 0)   = 1
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=2617250128, u64=281473298993488}} <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1098  sendto(14, "\3", 1, 0, NULL, 0 <unfinished ...>
+1105  <... epoll_ctl resumed>)          = 0
+1098  <... sendto resumed>)             = 1
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 14, {events=EPOLLIN, data={u32=3020004944, u64=281473701748304}} <unfinished ...>
+1105  recvfrom(12,  <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1105  <... recvfrom resumed>"\3", 2, 0, NULL, NULL) = 1
+1098  <... epoll_ctl resumed>)          = 0
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data={u32=2617250128, u64=281473298993488}} <unfinished ...>
+1098  recvfrom(14,  <unfinished ...>
+1105  <... epoll_ctl resumed>)          = 0
+1098  <... recvfrom resumed>"\3", 2, 0, NULL, NULL) = 1
+1105  recvfrom(12,  <unfinished ...>
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1105  <... recvfrom resumed>0xffff9c009043, 53, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 14, {events=EPOLLIN|EPOLLOUT, data={u32=3020004944, u64=281473701748304}} <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1098  <... epoll_ctl resumed>)          = 0
+1105  sendto(12, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, 0 <unfinished ...>
+1098  recvfrom(14,  <unfinished ...>
+1105  <... sendto resumed>)             = 53
+1098  <... recvfrom resumed>"\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, NULL) = 53
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=2617250128, u64=281473298993488}} <unfinished ...>
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1105  <... epoll_ctl resumed>)          = 0
+1098  recvfrom(14,  <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1098  <... recvfrom resumed>0xffffb401be98, 8192, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  wait4(1100,  <unfinished ...>
+1098  sendto(14, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, 0 <unfinished ...>
+1092  <... wait4 resumed>0xfffff8fa8a30, WNOHANG, NULL) = 0
+1098  <... sendto resumed>)             = 53
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1105  recvfrom(12,  <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1105  <... recvfrom resumed>"\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, NULL) = 53
+1098  sendto(14, "\4\32\5READY\vSocket-Type\0\0\0\4PUSH", 28, 0, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data={u32=2617250128, u64=281473298993488}} <unfinished ...>
+1098  <... sendto resumed>)             = 28
+1105  <... epoll_ctl resumed>)          = 0
+1105  recvfrom(12, "\4\32\5READY\vSocket-Type\0\0\0\4PUSH", 8192, 0, NULL, NULL) = 28
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 14, {events=EPOLLIN, data={u32=3020004944, u64=281473701748304}}) = 0
+1100  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=9367792})
+1105  sendto(12, "\4\32\5READY\vSocket-Type\0\0\0\4PULL", 28, 0, NULL, 0) = 28
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  recvfrom(14,  <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=2617250128, u64=281473298993488}} <unfinished ...>
+1098  <... recvfrom resumed>"\4\32\5READY\vSocket-Type\0\0\0\4PULL", 8192, 0, NULL, NULL) = 28
+1105  <... epoll_ctl resumed>)          = 0
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 14, {events=EPOLLIN|EPOLLOUT, data={u32=3020004944, u64=281473701748304}} <unfinished ...>
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1100  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1098  sendto(14, "\0000\7\0\0\0\2\0\0\0\1\0\0\0\2\0\0\0\1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\2\0\0\0\3\0\0\0\4\0\0\0", 50, 0, NULL, 0) = 50
+1105  recvfrom(12, "\0000\7\0\0\0\2\0\0\0\1\0\0\0\2\0\0\0\1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\2\0\0\0\3\0\0\0\4\0\0\0", 8192, 0, NULL, NULL) = 50
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 14, {events=EPOLLIN, data={u32=3020004944, u64=281473701748304}} <unfinished ...>
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  wait4(1096,  <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  <... wait4 resumed>0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  wait4(1100,  <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  <... wait4 resumed>0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1105  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1105  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=2617252480, u64=281473298995840}} <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1105  <... epoll_ctl resumed>)          = 0
+1105  sendto(11, "\0 \10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\0\0\0\0\7\0\0\0\0\0\0\0", 34, 0, NULL, 0) = 34
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  recvfrom(11,  <unfinished ...>
+1105  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1105  <... ppoll resumed>)              = 0 (Timeout)
+1094  <... recvfrom resumed>"\0 \10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\0\0\0\0\7\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 34
+1105  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=2617252480, u64=281473298995840}}) = 0
+1092  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=7092333})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  wait4(1100, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  wait4(1100, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1100  <... ppoll resumed>)              = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1100  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1106  +++ killed by SIGKILL +++
+1105  +++ killed by SIGKILL +++
+1104  +++ killed by SIGKILL +++
+1100  +++ killed by SIGKILL +++
+1092  <... ppoll resumed>)              = ? ERESTARTNOHAND (To be restarted if no handler)
+1098  recvfrom(14,  <unfinished ...>
+1092  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_KILLED, si_pid=1100, si_uid=0, si_status=SIGKILL, si_utime=0, si_stime=0} ---
+1094  recvfrom(11,  <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=7479709}, NULL, 0 <unfinished ...>
+1098  <... recvfrom resumed>"", 8192, 0, NULL, NULL) = 0
+1094  <... recvfrom resumed>"", 8192, 0, NULL, NULL) = 0
+1094  epoll_ctl(7, EPOLL_CTL_DEL, 11, 0xffffa0012148 <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_DEL, 14, 0xffffb4019e58 <unfinished ...>
+1094  <... epoll_ctl resumed>)          = 0
+1098  <... epoll_ctl resumed>)          = 0
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1098  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=6598084})
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1098  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=6000000}, NULL, 0 <unfinished ...>
+1094  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=5816125})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=6000000}, NULL, 0 <unfinished ...>
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  wait4(1100, [{WIFSIGNALED(s) && WTERMSIG(s) == SIGKILL}], WNOHANG, NULL) = 1100
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=8000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=3019905664, u64=281473701649024}} <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1098  <... epoll_ctl resumed>)          = 0
+1098  sendto(11, "\0 \3\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 34, 0, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... sendto resumed>)             = 34
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1094  recvfrom(10,  <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  <... recvfrom resumed>"\0 \3\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 34
+1098  <... ppoll resumed>)              = 0 (Timeout)
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=3019905664, u64=281473701649024}} <unfinished ...>
+1092  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=844250})
+1098  <... epoll_ctl resumed>)          = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096,  <unfinished ...>
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1092  <... wait4 resumed>0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=2000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=3019905664, u64=281473701649024}} <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1098  <... epoll_ctl resumed>)          = 0
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1098  sendto(11, "\0 \3\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 34, 0, NULL, 0 <unfinished ...>
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1098  <... sendto resumed>)             = 34
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  recvfrom(10,  <unfinished ...>
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1098  <... ppoll resumed>)              = 0 (Timeout)
+1094  <... recvfrom resumed>"\0 \3\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 34
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=3019905664, u64=281473701649024}}) = 0
+1092  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=6736042})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1098  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 14
+1098  connect(14, {sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/node-2"}, 24) = -1 ENOENT (No such file or directory)
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=5000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=3019905664, u64=281473701649024}} <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1098  <... epoll_ctl resumed>)          = 0
+1098  sendto(11, "\0 \3\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 34, 0, NULL, 0) = 34
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  recvfrom(10,  <unfinished ...>
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1098  <... ppoll resumed>)              = 0 (Timeout)
+1094  <... recvfrom resumed>"\0 \3\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 34
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=3019905664, u64=281473701649024}}) = 0
+1092  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=1723209})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1098  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 14
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1098  connect(14, {sa_family=AF_UNIX, sun_path="/tmp/osi-m2xe5Z/node-2"}, 24 <unfinished ...>
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... connect resumed>)            = -1 ENOENT (No such file or directory)
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096,  <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  <... wait4 resumed>0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1095  <... ppoll resumed>)              = 0 (Timeout)
+1095  ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=25000000}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=7000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=3019905664, u64=281473701649024}} <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1098  <... epoll_ctl resumed>)          = 0
+1098  sendto(11, "\0 \3\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 34, 0, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... sendto resumed>)             = 34
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1094  recvfrom(10,  <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  <... recvfrom resumed>"\0 \3\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 34
+1098  <... ppoll resumed>)              = 0 (Timeout)
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=3019905664, u64=281473701649024}} <unfinished ...>
+1092  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=5010125})
+1098  <... epoll_ctl resumed>)          = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1095  <... ppoll resumed>)              = 1 ([{fd=0, revents=POLLIN|POLLHUP}], left {tv_sec=0, tv_nsec=2331541})
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=12, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1095  rt_sigprocmask(SIG_BLOCK, ~[RT_1],  <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1095  <... rt_sigprocmask resumed>NULL, 8) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1095  exit(0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1094  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1095  <... exit resumed>)               = ?
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1095  +++ exited with 0 +++
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 13, {events=EPOLLIN|EPOLLOUT, data={u32=2684496464, u64=281473366239824}} <unfinished ...>
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  <... epoll_ctl resumed>)          = 0
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1094  sendto(13, "\0,\7\0\0\0\1\0\0\0\0\0\0\0\2\0\0\0\2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\10\0\0\0\t\0\0\0", 46, 0, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1094  <... sendto resumed>)             = 46
+1098  recvfrom(12, "\0,\7\0\0\0\1\0\0\0\0\0\0\0\2\0\0\0\2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\10\0\0\0\t\0\0\0", 8192, 0, NULL, NULL) = 46
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=9706000})
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 13, {events=EPOLLIN, data={u32=2684496464, u64=281473366239824}} <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1094  <... epoll_ctl resumed>)          = 0
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1092  <... ppoll resumed>)              = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=3019905664, u64=281473701649024}} <unfinished ...>
+1096  <... ppoll resumed>)              = 0 (Timeout)
+1098  <... epoll_ctl resumed>)          = 0
+1098  sendto(11, "\0 \10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\2\0\0\0\0\0\0\0\21\0\0\0\0\0\0\0", 34, 0, NULL, 0) = 34
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  recvfrom(10,  <unfinished ...>
+1096  ppoll([{fd=9, events=POLLIN}, {fd=8, events=POLLIN}], 2, {tv_sec=0, tv_nsec=10000000}, NULL, 0 <unfinished ...>
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  <... recvfrom resumed>"\0 \10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\2\0\0\0\0\0\0\0\21\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 34
+1098  <... ppoll resumed>)              = 0 (Timeout)
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=3019905664, u64=281473701649024}} <unfinished ...>
+1092  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=3217042})
+1098  <... epoll_ctl resumed>)          = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1092  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN|EPOLLOUT, data={u32=2684361264, u64=281473366104624}}) = 0
+1094  sendto(10, "\0 \6\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 34, 0, NULL, 0) = 34
+1098  recvfrom(11, "\0 \6\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 34
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  <... ppoll resumed>)              = 1 ([{fd=9, revents=POLLIN}], left {tv_sec=0, tv_nsec=7603625})
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN, data={u32=2684361264, u64=281473366104624}} <unfinished ...>
+1096  <... ppoll resumed>)              = 1 ([{fd=9, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1094  <... epoll_ctl resumed>)          = 0
+1096  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1096  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1099  rt_sigprocmask(SIG_BLOCK, ~[RT_1], NULL, 8) = 0
+1099  exit(0)                           = ?
+1099  +++ exited with 0 +++
+1097  ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=4, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1097  epoll_ctl(5, EPOLL_CTL_ADD, 13, {events=0, data={u32=2952792944, u64=281473634536304}}) = 0
+1097  epoll_ctl(5, EPOLL_CTL_MOD, 13, {events=EPOLLIN, data={u32=2952792944, u64=281473634536304}}) = 0
+1096  ppoll([{fd=3, events=POLLIN}], 1, NULL, NULL, 0 <unfinished ...>
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1097  epoll_ctl(5, EPOLL_CTL_ADD, 8, {events=0, data={u32=4197994688, u64=187651319156928}} <unfinished ...>
+1098  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1097  <... epoll_ctl resumed>)          = 0
+1097  epoll_ctl(5, EPOLL_CTL_MOD, 8, {events=EPOLLIN, data={u32=4197994688, u64=187651319156928}}) = 0
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1097  epoll_ctl(5, EPOLL_CTL_ADD, 9, {events=0, data={u32=4197954960, u64=187651319117200}} <unfinished ...>
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1097  <... epoll_ctl resumed>)          = 0
+1098  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1097  epoll_ctl(5, EPOLL_CTL_MOD, 9, {events=EPOLLIN, data={u32=4197954960, u64=187651319117200}}) = 0
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data={u32=3019903312, u64=281473701646672}}) = 0
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=3019903312, u64=281473701646672}}) = 0
+1097  ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_DEL, 10, 0xffffb4000b78 <unfinished ...>
+1097  <... ppoll resumed>)              = 0 (Timeout)
+1098  <... epoll_ctl resumed>)          = 0
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=3019905664, u64=281473701649024}} <unfinished ...>
+1097  ppoll([{fd=13, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1097  <... ppoll resumed>)              = 1 ([{fd=13, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1098  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=3019905664, u64=281473701649024}}) = 0
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1097  ppoll([{fd=13, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1097  <... ppoll resumed>)              = 0 (Timeout)
+1097  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1097  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1097  <... ppoll resumed>)              = 0 (Timeout)
+1097  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1098  epoll_ctl(7, EPOLL_CTL_DEL, 12, 0xffffb4001158 <unfinished ...>
+1097  <... ppoll resumed>)              = 1 ([{fd=9, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1098  <... epoll_ctl resumed>)          = 0
+1094  recvfrom(13, "", 8192, 0, NULL, NULL) = 0
+1097  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1098  epoll_ctl(7, EPOLL_CTL_DEL, 11, 0xffffb4001a88 <unfinished ...>
+1094  epoll_ctl(7, EPOLL_CTL_DEL, 13, 0xffffa0022a58 <unfinished ...>
+1098  <... epoll_ctl resumed>)          = 0
+1094  <... epoll_ctl resumed>)          = 0
+1097  ppoll([{fd=13, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=13, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1097  ppoll([{fd=13, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1097  <... ppoll resumed>)              = 0 (Timeout)
+1097  epoll_ctl(5, EPOLL_CTL_DEL, 13, 0xffffb0000b78) = 0
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  recvfrom(10,  <unfinished ...>
+1097  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  <... recvfrom resumed>"", 8192, 0, NULL, NULL) = 0
+1097  <... ppoll resumed>)              = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1094  epoll_ctl(7, EPOLL_CTL_DEL, 10, 0xffffa0001a38) = 0
+1097  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1097  epoll_ctl(5, EPOLL_CTL_DEL, 8, 0xaaaafa3850c8) = 0
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1097  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1097  <... ppoll resumed>)              = 1 ([{fd=9, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1097  ppoll([{fd=9, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1097  epoll_ctl(5, EPOLL_CTL_DEL, 9, 0xaaaafa37b598) = 0
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1097  ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=4, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  wait4(1096, 0xfffff8fa8a30, WNOHANG, NULL) = 0
+1096  <... ppoll resumed>)              = 1 ([{fd=3, revents=POLLIN}])
+1097  epoll_ctl(5, EPOLL_CTL_DEL, 4, 0xaaaafa36be58) = 0
+1097  ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1097  rt_sigprocmask(SIG_BLOCK, ~[RT_1], NULL, 8) = 0
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1097  exit(0)                           = ?
+1098  epoll_ctl(7, EPOLL_CTL_DEL, 6, 0xaaaafa36c528 <unfinished ...>
+1097  +++ exited with 0 +++
+1098  <... epoll_ctl resumed>)          = 0
+1098  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1098  rt_sigprocmask(SIG_BLOCK, ~[RT_1], NULL, 8) = 0
+1098  exit(0)                           = ?
+1098  +++ exited with 0 +++
+1096  exit_group(0)                     = ?
+1096  +++ exited with 0 +++
+1092  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1096, si_uid=0, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+1092  wait4(1096, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], WNOHANG, NULL) = 1096
+1092  ppoll([{fd=3, events=POLLIN}], 1, NULL, NULL, 0 <unfinished ...>
+1093  ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=4, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1093  epoll_ctl(5, EPOLL_CTL_ADD, 12, {events=0, data={u32=2550139760, u64=281473231883120}}) = 0
+1093  epoll_ctl(5, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=2550139760, u64=281473231883120}}) = 0
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1093  epoll_ctl(5, EPOLL_CTL_ADD, 8, {events=0, data={u32=3693566592, u64=187650814728832}} <unfinished ...>
+1094  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1093  <... epoll_ctl resumed>)          = 0
+1093  epoll_ctl(5, EPOLL_CTL_MOD, 8, {events=EPOLLIN, data={u32=3693566592, u64=187650814728832}}) = 0
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1093  ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  epoll_ctl(7, EPOLL_CTL_DEL, 9, 0xffffa0000b78) = 0
+1093  ppoll([{fd=12, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=12, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1093  ppoll([{fd=12, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1093  <... ppoll resumed>)              = 0 (Timeout)
+1093  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1093  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+1094  <... ppoll resumed>)              = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1093  <... ppoll resumed>)              = 0 (Timeout)
+1093  ppoll([{fd=12, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=12, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1093  ppoll([{fd=12, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1093  epoll_ctl(5, EPOLL_CTL_DEL, 12, 0xffff98000b78) = 0
+1093  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1093  ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1093  epoll_ctl(5, EPOLL_CTL_DEL, 8, 0xaaaadc275a88) = 0
+1093  ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=4, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1092  <... ppoll resumed>)              = 1 ([{fd=3, revents=POLLIN}])
+1093  epoll_ctl(5, EPOLL_CTL_DEL, 4, 0xaaaadc264e98) = 0
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+1093  ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1094  epoll_ctl(7, EPOLL_CTL_DEL, 6, 0xaaaadc265568 <unfinished ...>
+1093  rt_sigprocmask(SIG_BLOCK, ~[RT_1],  <unfinished ...>
+1094  <... epoll_ctl resumed>)          = 0
+1093  <... rt_sigprocmask resumed>NULL, 8) = 0
+1094  ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+1093  exit(0 <unfinished ...>
+1094  rt_sigprocmask(SIG_BLOCK, ~[RT_1],  <unfinished ...>
+1093  <... exit resumed>)               = ?
+1094  <... rt_sigprocmask resumed>NULL, 8) = 0
+1093  +++ exited with 0 +++
+1094  exit(0)                           = ?
+1094  +++ exited with 0 +++
+1092  exit_group(0)                     = ?
+1092  +++ exited with 0 +++
