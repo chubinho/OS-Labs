@@ -1,0 +1,9 @@
+PID=1041 TID=1041 main live=1
+PID=1041 TID=1042 start live=2
+PID=1041 TID=1043 start live=3
+PID=1041 TID=1044 start live=4
+PID=1041 TID=1043 finish live=4
+PID=1041 TID=1044 finish live=3
+PID=1041 TID=1042 finish live=2
+PID=1041 n=100000 limit=4 peak=4
+seconds=0.005673708 sorted=OK checksum=8645112016494273649

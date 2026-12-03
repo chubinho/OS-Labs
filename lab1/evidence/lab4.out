@@ -1,0 +1,8 @@
+Output file (first line):
+[parent PID=1051] child PID=1052
+[child PID=1052] ready
+Enter integer commands; EOF to finish:
+[child PID=1052] line=1 result=10
+[child PID=1052] line=2 result=-3
+10
+-3

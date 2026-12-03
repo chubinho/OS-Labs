@@ -1,0 +1,9 @@
+[parent pid=1035] Enter output filename
+[parent pid=1035] created child=1036
+[child pid=1036] output=results.txt
+[parent pid=1035] child READY; enter commands
+[child pid=1036] line=1: result=10
+[child pid=1036] line=2: result=-3
+[parent pid=1035] waitpid reaped child=1036 exit=0
+10
+-3

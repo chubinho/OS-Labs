@@ -1,0 +1,100 @@
+1051  execve("./build/parent", ["./build/parent", "./build/child"], 0xffffdbd2dc10 /* 6 vars */) = 0
+1051  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff96aad000
+1051  openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+1051  mmap(NULL, 9596, PROT_READ, MAP_PRIVATE, 3, 0) = 0xffff96aaa000
+1051  close(3)                          = 0
+1051  openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+1051  mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffff968a9000
+1051  mmap(0xffff968b0000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xffff968b0000
+1051  munmap(0xffff968a9000, 28672)     = 0
+1051  munmap(0xffff96a6e000, 36752)     = 0
+1051  mmap(0xffff96a5d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x19d000) = 0xffff96a5d000
+1051  mmap(0xffff96a62000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffff96a62000
+1051  close(3)                          = 0
+1051  munmap(0xffff96aaa000, 9596)      = 0
+1051  rt_sigprocmask(SIG_BLOCK, [USR1 USR2], NULL, 8) = 0
+1051  rt_sigaction(SIGINT, {sa_handler=0xaaaab88e1c80, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1051  rt_sigaction(SIGTERM, {sa_handler=0xaaaab88e1c80, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1051  write(2, "Output file (first line):\n", 26) = 26
+1051  openat(AT_FDCWD, "/tmp/lab4-UQpW9D", O_RDWR|O_CREAT|O_EXCL, 0600) = 3
+1051  unlinkat(AT_FDCWD, "/tmp/lab4-UQpW9D", 0) = 0
+1051  ftruncate(3, 8)                   = 0
+1051  fallocate(3, 0, 0, 8)             = 0
+1051  mmap(NULL, 8, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0xffff96aac000
+1051  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0xffff96aadfb0) = 1052
+1051  write(2, "[parent PID=1051] child PID=1052\n", 33) = 33
+1051  rt_sigtimedwait([USR2],  <unfinished ...>
+1052  execve("./build/child", ["./build/child", "results.txt", "3", "1051"], 0xffffca1f1530 /* 6 vars */) = 0
+1052  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffffb6ca8000
+1052  openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 4
+1052  mmap(NULL, 9596, PROT_READ, MAP_PRIVATE, 4, 0) = 0xffffb6ca5000
+1052  close(4)                          = 0
+1052  openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 4
+1052  mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffffb6aa4000
+1052  mmap(0xffffb6ab0000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 4, 0) = 0xffffb6ab0000
+1052  munmap(0xffffb6aa4000, 49152)     = 0
+1052  munmap(0xffffb6c6e000, 16272)     = 0
+1052  mmap(0xffffb6c5d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 4, 0x19d000) = 0xffffb6c5d000
+1052  mmap(0xffffb6c62000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffffb6c62000
+1052  close(4)                          = 0
+1052  munmap(0xffffb6ca5000, 9596)      = 0
+1052  rt_sigprocmask(SIG_BLOCK, [USR1 USR2], NULL, 8) = 0
+1052  rt_sigaction(SIGINT, {sa_handler=0xaaaaba7816d0, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1052  rt_sigaction(SIGTERM, {sa_handler=0xaaaaba7816d0, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+1052  mmap(NULL, 8, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0xffffb6ca7000
+1052  openat(AT_FDCWD, "results.txt", O_WRONLY|O_CREAT|O_NONBLOCK, 0666) = 4
+1052  ftruncate(4, 0)                   = 0
+1052  write(2, "[child PID=1052] ready\n", 23) = 23
+1052  kill(1051, SIGUSR2 <unfinished ...>
+1051  <... rt_sigtimedwait resumed>{si_signo=SIGUSR2, si_code=SI_USER, si_pid=1052, si_uid=0}, {tv_sec=1, tv_nsec=0}, 8) = 12 (SIGUSR2)
+1052  <... kill resumed>)               = 0
+1051  write(2, "Enter integer commands; EOF to finish:\n", 39 <unfinished ...>
+1052  rt_sigtimedwait([USR1],  <unfinished ...>
+1051  <... write resumed>)              = 39
+1051  ftruncate(3, 16)                  = 0
+1051  fallocate(3, 0, 0, 16)            = 0
+1051  mmap(NULL, 16, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0xffff96aab000
+1051  munmap(0xffff96aab000, 16)        = 0
+1051  kill(1052, SIGUSR1)               = 0
+1052  <... rt_sigtimedwait resumed>{si_signo=SIGUSR1, si_code=SI_USER, si_pid=1051, si_uid=0}, {tv_sec=1, tv_nsec=0}, 8) = 10 (SIGUSR1)
+1051  rt_sigtimedwait([USR2],  <unfinished ...>
+1052  mmap(NULL, 16, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0xffffb6ca6000
+1052  write(4, "10\n", 3)               = 3
+1052  write(2, "[child PID=1052] line=1 result=10\n", 34) = 34
+1052  munmap(0xffffb6ca6000, 16)        = 0
+1052  kill(1051, SIGUSR2 <unfinished ...>
+1051  <... rt_sigtimedwait resumed>{si_signo=SIGUSR2, si_code=SI_USER, si_pid=1052, si_uid=0}, {tv_sec=1, tv_nsec=0}, 8) = 12 (SIGUSR2)
+1052  <... kill resumed>)               = 0
+1051  ftruncate(3, 13 <unfinished ...>
+1052  rt_sigtimedwait([USR1],  <unfinished ...>
+1051  <... ftruncate resumed>)          = 0
+1051  fallocate(3, 0, 0, 13)            = 0
+1051  mmap(NULL, 13, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0xffff96aab000
+1051  munmap(0xffff96aab000, 13)        = 0
+1051  kill(1052, SIGUSR1)               = 0
+1052  <... rt_sigtimedwait resumed>{si_signo=SIGUSR1, si_code=SI_USER, si_pid=1051, si_uid=0}, {tv_sec=1, tv_nsec=0}, 8) = 10 (SIGUSR1)
+1051  rt_sigtimedwait([USR2],  <unfinished ...>
+1052  mmap(NULL, 13, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0xffffb6ca6000
+1052  write(4, "-3\n", 3)               = 3
+1052  write(2, "[child PID=1052] line=2 result=-3\n", 34) = 34
+1052  munmap(0xffffb6ca6000, 13)        = 0
+1052  kill(1051, SIGUSR2 <unfinished ...>
+1051  <... rt_sigtimedwait resumed>{si_signo=SIGUSR2, si_code=SI_USER, si_pid=1052, si_uid=0}, {tv_sec=1, tv_nsec=0}, 8) = 12 (SIGUSR2)
+1052  <... kill resumed>)               = 0
+1051  wait4(1052,  <unfinished ...>
+1052  rt_sigtimedwait([USR1],  <unfinished ...>
+1051  <... wait4 resumed>0xaaaab8900030, WNOHANG, NULL) = 0
+1051  kill(1052, SIGUSR1)               = 0
+1052  <... rt_sigtimedwait resumed>{si_signo=SIGUSR1, si_code=SI_USER, si_pid=1051, si_uid=0}, {tv_sec=1, tv_nsec=0}, 8) = 10 (SIGUSR1)
+1051  wait4(1052,  <unfinished ...>
+1052  munmap(0xffffb6ca7000, 8)         = 0
+1052  close(4)                          = 0
+1052  close(3)                          = 0
+1052  exit_group(0)                     = ?
+1052  +++ exited with 0 +++
+1051  <... wait4 resumed>[{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 1052
+1051  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1052, si_uid=0, si_status=0, si_utime=0, si_stime=0} ---
+1051  munmap(0xffff96aac000, 8)         = 0
+1051  close(3)                          = 0
+1051  exit_group(0)                     = ?
+1051  +++ exited with 0 +++

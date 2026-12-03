@@ -1,0 +1,68 @@
+1035  execve("./build/parent", ["./build/parent", "./build/child"], 0xffffe143ebd0 /* 6 vars */) = 0
+1035  openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+1035  close(3)                          = 0
+1035  openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+1035  read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0@\0\0\0\0\0\0\0\350:\32\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0=\0<\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0"..., 832) = 832
+1035  close(3)                          = 0
+1035  write(2, "[parent pid=1035] Enter output filename\n", 40) = 40
+1035  read(0, "results.txt\n100 2 5\n-7 2\n", 4096) = 25
+1035  pipe2([3, 4], 0)                  = 0
+1035  pipe2([5, 6], 0)                  = 0
+1035  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0xffffacec0fb0) = 1036
+1035  write(2, "[parent pid=1035] created child=1036\n", 37) = 37
+1035  close(3 <unfinished ...>
+1036  dup3(3, 0, 0 <unfinished ...>
+1035  <... close resumed>)              = 0
+1035  close(6 <unfinished ...>
+1036  <... dup3 resumed>)               = 0
+1035  <... close resumed>)              = 0
+1035  read(5,  <unfinished ...>
+1036  dup3(6, 1, 0)                     = 1
+1036  close(3)                          = 0
+1036  close(5)                          = 0
+1036  close(4)                          = 0
+1036  close(6)                          = 0
+1036  execve("./build/child", ["child", "results.txt"], 0xffffeb105b10 /* 6 vars */) = 0
+1036  openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+1036  close(3)                          = 0
+1036  openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+1036  read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0@\0\0\0\0\0\0\0\350:\32\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0=\0<\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0"..., 832) = 832
+1036  close(3)                          = 0
+1036  openat(AT_FDCWD, "results.txt", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3
+1036  write(2, "[child pid=1036] output=results.txt\n", 36) = 36
+1036  write(1, "R", 1 <unfinished ...>
+1035  <... read resumed>"R", 1)         = 1
+1036  <... write resumed>)              = 1
+1035  write(2, "[parent pid=1035] child READY; enter commands\n", 46) = 46
+1035  write(4, "100 2 5\n", 8)          = 8
+1035  read(5,  <unfinished ...>
+1036  read(0, "100 2 5\n", 4096)        = 8
+1036  write(3, "10\n", 3)               = 3
+1036  write(2, "[child pid=1036] line=1: result=10\n", 35) = 35
+1036  write(1, "O", 1 <unfinished ...>
+1035  <... read resumed>"O", 1)         = 1
+1036  <... write resumed>)              = 1
+1035  write(4, "-7 2\n", 5)             = 5
+1036  read(0,  <unfinished ...>
+1035  read(5,  <unfinished ...>
+1036  <... read resumed>"-7 2\n", 4096) = 5
+1036  write(3, "-3\n", 3)               = 3
+1036  write(2, "[child pid=1036] line=2: result=-3\n", 35) = 35
+1036  write(1, "O", 1 <unfinished ...>
+1035  <... read resumed>"O", 1)         = 1
+1036  <... write resumed>)              = 1
+1035  read(0,  <unfinished ...>
+1036  read(0,  <unfinished ...>
+1035  <... read resumed>"", 4096)       = 0
+1035  close(5)                          = 0
+1035  close(4)                          = 0
+1036  <... read resumed>"", 4096)       = 0
+1035  wait4(1036,  <unfinished ...>
+1036  close(3)                          = 0
+1036  exit_group(0)                     = ?
+1036  +++ exited with 0 +++
+1035  <... wait4 resumed>[{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 1036
+1035  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1036, si_uid=0, si_status=0, si_utime=0, si_stime=0} ---
+1035  write(2, "[parent pid=1035] waitpid reaped child=1036 exit=0\n", 51) = 51
+1035  exit_group(0)                     = ?
+1035  +++ exited with 0 +++

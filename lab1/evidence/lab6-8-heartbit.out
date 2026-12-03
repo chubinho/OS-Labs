@@ -1,0 +1,13 @@
+[controller PID=1092] IPC=/tmp/osi-m2xe5Z
+[worker PID=1096 TID=1099] token=1 calculator
+[worker PID=1096 TID=1096] token=1 reactor
+Ok: 1096
+[worker PID=1100 TID=1106] token=2 calculator
+[worker PID=1100 TID=1100] token=2 reactor
+Ok: 1100
+Ok
+Ok:20: 7
+[controller PID=1092] reaped id=20 PID=1100 signal=9
+Heartbit: node 20 is unavailable now
+Ok:10: 17
+[controller PID=1092] reaped id=10 PID=1096 exit=0

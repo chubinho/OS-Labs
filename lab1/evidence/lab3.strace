@@ -1,0 +1,53 @@
+1041  execve("./build/mergesort", ["./build/mergesort", "-n", "100000", "-t", "4", "--verbose"], 0xffffea8edba0 /* 6 vars */) = 0
+1041  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff908be000
+1041  mmap(NULL, 9596, PROT_READ, MAP_PRIVATE, 3, 0) = 0xffff908bb000
+1041  mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffff906ba000
+1041  mmap(0xffff906c0000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xffff906c0000
+1041  munmap(0xffff906ba000, 24576)     = 0
+1041  munmap(0xffff9087e000, 40848)     = 0
+1041  mprotect(0xffff9085a000, 77824, PROT_NONE) = 0
+1041  mmap(0xffff9086d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x19d000) = 0xffff9086d000
+1041  mmap(0xffff90872000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffff90872000
+1041  mprotect(0xffff9086d000, 12288, PROT_READ) = 0
+1041  mprotect(0xaaaabe45f000, 4096, PROT_READ) = 0
+1041  mprotect(0xffff908c6000, 8192, PROT_READ) = 0
+1041  munmap(0xffff908bb000, 9596)      = 0
+1041  mmap(NULL, 401408, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff9065e000
+1041  mmap(NULL, 401408, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff905fc000
+1041  mmap(NULL, 8454144, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0xffff8fdec000
+1041  mprotect(0xffff8fdfc000, 8388608, PROT_READ|PROT_WRITE) = 0
+1041  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffff905fb270, parent_tid=0xffff905fb270, exit_signal=0, stack=0xffff8fdec000, stack_size=0x80ea60, tls=0xffff905fb8e0}, 88) = -1 ENOSYS (Function not implemented)
+1041  clone(child_stack=0xffff905faa60, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, parent_tid=[1042], tls=0xffff905fb8e0, child_tidptr=0xffff905fb270) = 1042
+1041  mmap(NULL, 8454144, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0xffff8f5dc000
+1041  mprotect(0xffff8f5ec000, 8388608, PROT_READ|PROT_WRITE) = 0
+1041  clone(child_stack=0xffff8fdeaa60, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, parent_tid=[1043], tls=0xffff8fdeb8e0, child_tidptr=0xffff8fdeb270) = 1043
+1041  futex(0xffff8fdeb270, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 1043, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+1043  futex(0xffffcd582878, FUTEX_WAIT_PRIVATE, 2, NULL <unfinished ...>
+1042  futex(0xffffcd582878, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+1043  <... futex resumed>)              = 0
+1042  <... futex resumed>)              = 1
+1042  mmap(NULL, 8454144, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0xffff8edcc000
+1042  mprotect(0xffff8eddc000, 8388608, PROT_READ|PROT_WRITE <unfinished ...>
+1043  futex(0xffffcd582878, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+1042  <... mprotect resumed>)           = 0
+1043  <... futex resumed>)              = 0
+1042  mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff86c00000
+1042  munmap(0xffff86c00000, 20971520)  = 0
+1042  munmap(0xffff8c000000, 46137344)  = 0
+1042  mprotect(0xffff88000000, 135168, PROT_READ|PROT_WRITE) = 0
+1042  clone(child_stack=0xffff8f5daa60, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, parent_tid=[1044], tls=0xffff8f5db8e0, child_tidptr=0xffff8f5db270) = 1044
+1043  exit(0)                           = ?
+1041  <... futex resumed>)              = 0
+1043  +++ exited with 0 +++
+1041  futex(0xffff905fb270, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 1042, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+1042  futex(0xffff8f5db270, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 1044, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+1044  exit(0)                           = ?
+1044  +++ exited with 0 +++
+1042  <... futex resumed>)              = 0
+1042  exit(0)                           = ?
+1041  <... futex resumed>)              = 0
+1042  +++ exited with 0 +++
+1041  munmap(0xffff905fc000, 401408)    = 0
+1041  munmap(0xffff9065e000, 401408)    = 0
+1041  exit_group(0)                     = ?
+1041  +++ exited with 0 +++

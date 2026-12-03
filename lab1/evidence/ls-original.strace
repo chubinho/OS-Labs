@@ -1,0 +1,203 @@
+4086  execve("/usr/bin/ls", ["ls", "-la", "/"], 0xffffdbc8c8f8 /* 8 vars */) = 0
+4086  brk(NULL)                         = 0xaaaabbda4000
+4086  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff8f376000
+4086  faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+4086  openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+4086  fstat(3, {st_mode=S_IFREG|0644, st_size=11551, ...}) = 0
+4086  mmap(NULL, 11551, PROT_READ, MAP_PRIVATE, 3, 0) = 0xffff8f373000
+4086  close(3)                          = 0
+4086  openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libselinux.so.1", O_RDONLY|O_CLOEXEC) = 3
+4086  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+4086  fstat(3, {st_mode=S_IFREG|0644, st_size=198800, ...}) = 0
+4086  mmap(NULL, 337472, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffff8f2ed000
+4086  mmap(0xffff8f2f0000, 271936, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xffff8f2f0000
+4086  munmap(0xffff8f2ed000, 12288)     = 0
+4086  munmap(0xffff8f333000, 50752)     = 0
+4086  mprotect(0xffff8f31c000, 77824, PROT_NONE) = 0
+4086  mmap(0xffff8f32f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2f000) = 0xffff8f32f000
+4086  mmap(0xffff8f331000, 5696, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffff8f331000
+4086  close(3)                          = 0
+4086  openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+4086  read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0"..., 832) = 832
+4086  fstat(3, {st_mode=S_IFREG|0755, st_size=1722920, ...}) = 0
+4086  mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffff8f122000
+4086  mmap(0xffff8f130000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xffff8f130000
+4086  munmap(0xffff8f122000, 57344)     = 0
+4086  munmap(0xffff8f2ee000, 8080)      = 0
+4086  mprotect(0xffff8f2ca000, 77824, PROT_NONE) = 0
+4086  mmap(0xffff8f2dd000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x19d000) = 0xffff8f2dd000
+4086  mmap(0xffff8f2e2000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffff8f2e2000
+4086  close(3)                          = 0
+4086  openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC) = 3
+4086  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+4086  fstat(3, {st_mode=S_IFREG|0644, st_size=592328, ...}) = 0
+4086  mmap(NULL, 721536, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffff8f07f000
+4086  mmap(0xffff8f080000, 656000, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xffff8f080000
+4086  munmap(0xffff8f07f000, 4096)      = 0
+4086  munmap(0xffff8f121000, 57984)     = 0
+4086  mprotect(0xffff8f108000, 94208, PROT_NONE) = 0
+4086  mmap(0xffff8f11f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x8f000) = 0xffff8f11f000
+4086  close(3)                          = 0
+4086  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff8f371000
+4086  set_tid_address(0xffff8f3710f0)   = 4086
+4086  set_robust_list(0xffff8f371100, 24) = 0
+4086  rseq(0xffff8f371740, 0x20, 0, 0xd428bc00) = 0
+4086  mprotect(0xffff8f2dd000, 12288, PROT_READ) = 0
+4086  mprotect(0xffff8f11f000, 4096, PROT_READ) = 0
+4086  mprotect(0xffff8f32f000, 4096, PROT_READ) = 0
+4086  mprotect(0xaaaab39fe000, 8192, PROT_READ) = 0
+4086  mprotect(0xffff8f37e000, 8192, PROT_READ) = 0
+4086  prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+4086  munmap(0xffff8f373000, 11551)     = 0
+4086  statfs("/sys/fs/selinux", 0xffffffea6dc0) = -1 ENOENT (No such file or directory)
+4086  statfs("/selinux", 0xffffffea6dc0) = -1 ENOENT (No such file or directory)
+4086  getrandom("\xe3\x4b\xe7\x9d\x57\x24\x9c\x94", 8, GRND_NONBLOCK) = 8
+4086  brk(NULL)                         = 0xaaaabbda4000
+4086  brk(0xaaaabbdc5000)               = 0xaaaabbdc5000
+4086  openat(AT_FDCWD, "/proc/filesystems", O_RDONLY|O_CLOEXEC) = 3
+4086  fstat(3, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+4086  read(3, "nodev\tsysfs\nnodev\ttmpfs\nnodev\tbd"..., 1024) = 577
+4086  read(3, "", 1024)                 = 0
+4086  close(3)                          = 0
+4086  faccessat(AT_FDCWD, "/etc/selinux/config", F_OK) = -1 ENOENT (No such file or directory)
+4086  ioctl(1, TCGETS, {c_iflag=ICRNL|IXON, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+4086  statx(AT_FDCWD, "/", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=STATX_ATTR_MOUNT_ROOT, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+4086  lgetxattr("/", "security.selinux", 0xaaaabbda9580, 255) = -1 ENODATA (No data available)
+4086  listxattr("/", "", 152)           = 0
+4086  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3
+4086  connect(3, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)
+4086  close(3)                          = 0
+4086  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3
+4086  connect(3, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)
+4086  close(3)                          = 0
+4086  newfstatat(AT_FDCWD, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=494, ...}, 0) = 0
+4086  newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+4086  openat(AT_FDCWD, "/etc/nsswitch.conf", O_RDONLY|O_CLOEXEC) = 3
+4086  fstat(3, {st_mode=S_IFREG|0644, st_size=494, ...}) = 0
+4086  read(3, "# /etc/nsswitch.conf\n#\n# Example"..., 4096) = 494
+4086  read(3, "", 4096)                 = 0
+4086  fstat(3, {st_mode=S_IFREG|0644, st_size=494, ...}) = 0
+4086  close(3)                          = 0
+4086  openat(AT_FDCWD, "/etc/passwd", O_RDONLY|O_CLOEXEC) = 3
+4086  fstat(3, {st_mode=S_IFREG|0644, st_size=888, ...}) = 0
+4086  lseek(3, 0, SEEK_SET)             = 0
+4086  read(3, "root:x:0:0:root:/root:/bin/bash\n"..., 4096) = 888
+4086  close(3)                          = 0
+4086  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3
+4086  connect(3, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)
+4086  close(3)                          = 0
+4086  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3
+4086  connect(3, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)
+4086  close(3)                          = 0
+4086  newfstatat(AT_FDCWD, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=494, ...}, 0) = 0
+4086  openat(AT_FDCWD, "/etc/group", O_RDONLY|O_CLOEXEC) = 3
+4086  fstat(3, {st_mode=S_IFREG|0644, st_size=515, ...}) = 0
+4086  lseek(3, 0, SEEK_SET)             = 0
+4086  read(3, "root:x:0:\ndaemon:x:1:\nbin:x:2:\ns"..., 4096) = 515
+4086  close(3)                          = 0
+4086  openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+4086  fstat(3, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+4086  getdents64(3, 0xaaaabbdab410 /* 22 entries */, 32768) = 544
+4086  statx(AT_FDCWD, "/.", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=STATX_ATTR_MOUNT_ROOT, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+4086  lgetxattr("/.", "security.selinux", 0xaaaabbda9c50, 255) = -1 ENODATA (No data available)
+4086  listxattr("/.", "", 152)          = 0
+4086  statx(AT_FDCWD, "/..", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=STATX_ATTR_MOUNT_ROOT, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+4086  lgetxattr("/..", "security.selinux", 0xaaaabbda9d60, 255) = -1 ENODATA (No data available)
+4086  listxattr("/..", "", 152)         = 0
+4086  statx(AT_FDCWD, "/var", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+4086  lgetxattr("/var", "security.selinux", 0xaaaabbda9e90, 255) = -1 ENODATA (No data available)
+4086  listxattr("/var", "", 152)        = 0
+4086  statx(AT_FDCWD, "/proc", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=STATX_ATTR_MOUNT_ROOT, stx_mode=S_IFDIR|0555, stx_size=0, ...}) = 0
+4086  lgetxattr("/proc", "security.selinux", 0xaaaabbda9fc0, 255) = -1 EOPNOTSUPP (Operation not supported)
+4086  listxattr("/proc", "", 152)       = 0
+4086  statx(AT_FDCWD, "/bin", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFLNK|0777, stx_size=7, ...}) = 0
+4086  lgetxattr("/bin", "security.selinux", 0xaaaabbdaa0f0, 255) = -1 ENODATA (No data available)
+4086  readlinkat(AT_FDCWD, "/bin", "usr/bin", 8) = 7
+4086  statx(AT_FDCWD, "/dev", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=STATX_ATTR_MOUNT_ROOT, stx_mode=S_IFDIR|0755, stx_size=340, ...}) = 0
+4086  lgetxattr("/dev", "security.selinux", 0xaaaabbdaa240, 255) = -1 ENODATA (No data available)
+4086  listxattr("/dev", "", 152)        = 0
+4086  statx(AT_FDCWD, "/root", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0700, stx_size=4096, ...}) = 0
+4086  lgetxattr("/root", "security.selinux", 0xaaaabbdaa370, 255) = -1 ENODATA (No data available)
+4086  listxattr("/root", "", 152)       = 0
+4086  statx(AT_FDCWD, "/lib", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFLNK|0777, stx_size=7, ...}) = 0
+4086  lgetxattr("/lib", "security.selinux", 0xaaaabbdaa390, 255) = -1 ENODATA (No data available)
+4086  readlinkat(AT_FDCWD, "/lib", "usr/lib", 8) = 7
+4086  statx(AT_FDCWD, "/mnt", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+4086  lgetxattr("/mnt", "security.selinux", 0xaaaabbdaa3d0, 255) = -1 ENODATA (No data available)
+4086  listxattr("/mnt", "", 152)        = 0
+4086  statx(AT_FDCWD, "/usr", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+4086  lgetxattr("/usr", "security.selinux", 0xaaaabbdaa3f0, 255) = -1 ENODATA (No data available)
+4086  listxattr("/usr", "", 152)        = 0
+4086  statx(AT_FDCWD, "/srv", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+4086  lgetxattr("/srv", "security.selinux", 0xaaaabbdaa410, 255) = -1 ENODATA (No data available)
+4086  listxattr("/srv", "", 152)        = 0
+4086  statx(AT_FDCWD, "/sys", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=STATX_ATTR_MOUNT_ROOT, stx_mode=S_IFDIR|0555, stx_size=0, ...}) = 0
+4086  lgetxattr("/sys", "security.selinux", 0xaaaabbdaa430, 255) = -1 ENODATA (No data available)
+4086  listxattr("/sys", "", 152)        = 0
+4086  statx(AT_FDCWD, "/sbin", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFLNK|0777, stx_size=8, ...}) = 0
+4086  lgetxattr("/sbin", "security.selinux", 0xaaaabbdaa450, 255) = -1 ENODATA (No data available)
+4086  readlinkat(AT_FDCWD, "/sbin", "usr/sbin", 9) = 8
+4086  statx(AT_FDCWD, "/boot", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+4086  lgetxattr("/boot", "security.selinux", 0xaaaabbdaa490, 255) = -1 ENODATA (No data available)
+4086  listxattr("/boot", "", 152)       = 0
+4086  statx(AT_FDCWD, "/run", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+4086  lgetxattr("/run", "security.selinux", 0xaaaabbdaa4b0, 255) = -1 ENODATA (No data available)
+4086  listxattr("/run", "", 152)        = 0
+4086  statx(AT_FDCWD, "/home", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+4086  lgetxattr("/home", "security.selinux", 0xaaaabbdaa4d0, 255) = -1 ENODATA (No data available)
+4086  listxattr("/home", "", 152)       = 0
+4086  statx(AT_FDCWD, "/media", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+4086  lgetxattr("/media", "security.selinux", 0xaaaabbdaa4f0, 255) = -1 ENODATA (No data available)
+4086  listxattr("/media", "", 152)      = 0
+4086  statx(AT_FDCWD, "/tmp", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|S_ISVTX|0777, stx_size=4096, ...}) = 0
+4086  lgetxattr("/tmp", "security.selinux", 0xaaaabbdaa510, 255) = -1 ENODATA (No data available)
+4086  listxattr("/tmp", "", 152)        = 0
+4086  statx(AT_FDCWD, "/etc", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+4086  lgetxattr("/etc", "security.selinux", 0xaaaabbdaa530, 255) = -1 ENODATA (No data available)
+4086  listxattr("/etc", "", 152)        = 0
+4086  statx(AT_FDCWD, "/opt", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+4086  lgetxattr("/opt", "security.selinux", 0xaaaabbdaa550, 255) = -1 ENODATA (No data available)
+4086  listxattr("/opt", "", 152)        = 0
+4086  statx(AT_FDCWD, "/labs", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=STATX_ATTR_MOUNT_ROOT, stx_mode=S_IFDIR|0755, stx_size=96, ...}) = 0
+4086  lgetxattr("/labs", "security.selinux", 0xaaaabbdaa570, 255) = -1 EOPNOTSUPP (Operation not supported)
+4086  listxattr("/labs", 0xffffffea6688, 152) = -1 EOPNOTSUPP (Operation not supported)
+4086  statx(AT_FDCWD, "/.dockerenv", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW|AT_NO_AUTOMOUNT, STATX_MODE|STATX_NLINK|STATX_UID|STATX_GID|STATX_MTIME|STATX_SIZE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0755, stx_size=0, ...}) = 0
+4086  lgetxattr("/.dockerenv", "security.selinux", 0xaaaabbdaa590, 255) = -1 ENODATA (No data available)
+4086  listxattr("/.dockerenv", "", 152) = 0
+4086  getdents64(3, 0xaaaabbdab410 /* 0 entries */, 32768) = 0
+4086  close(3)                          = 0
+4086  fstat(1, {st_mode=S_IFCHR|0620, st_rdev=makedev(0x88, 0), ...}) = 0
+4086  write(1, "total 68\n", 9)         = 9
+4086  openat(AT_FDCWD, "/etc/localtime", O_RDONLY|O_CLOEXEC) = 3
+4086  fstat(3, {st_mode=S_IFREG|0644, st_size=1535, ...}) = 0
+4086  fstat(3, {st_mode=S_IFREG|0644, st_size=1535, ...}) = 0
+4086  read(3, "TZif2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\21\0\0\0\21\0\0\0\0"..., 4096) = 1535
+4086  lseek(3, -927, SEEK_CUR)          = 608
+4086  read(3, "TZif2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\21\0\0\0\21\0\0\0\0"..., 4096) = 927
+4086  close(3)                          = 0
+4086  write(1, "drwxr-xr-x   1 root root 4096 Se"..., 45) = 45
+4086  write(1, "drwxr-xr-x   1 root root 4096 Se"..., 46) = 46
+4086  write(1, "-rwxr-xr-x   1 root root    0 Se"..., 54) = 54
+4086  write(1, "lrwxrwxrwx   1 root root    7 Ap"..., 58) = 58
+4086  write(1, "drwxr-xr-x   2 root root 4096 Ap"..., 48) = 48
+4086  write(1, "drwxr-xr-x   5 root root  340 Se"..., 47) = 47
+4086  write(1, "drwxr-xr-x   1 root root 4096 Se"..., 47) = 47
+4086  write(1, "drwxr-xr-x   3 root root 4096 Se"..., 48) = 48
+4086  write(1, "drwxr-xr-x   3 root root   96 Se"..., 48) = 48
+4086  write(1, "lrwxrwxrwx   1 root root    7 Ap"..., 58) = 58
+4086  write(1, "drwxr-xr-x   2 root root 4096 Se"..., 49) = 49
+4086  write(1, "drwxr-xr-x   2 root root 4096 Se"..., 47) = 47
+4086  write(1, "drwxr-xr-x   2 root root 4096 Se"..., 47) = 47
+4086  write(1, "dr-xr-xr-x 234 root root    0 Se"..., 48) = 48
+4086  write(1, "drwx------   2 root root 4096 Se"..., 48) = 48
+4086  write(1, "drwxr-xr-x   1 root root 4096 Se"..., 47) = 47
+4086  write(1, "lrwxrwxrwx   1 root root    8 Ap"..., 60) = 60
+4086  write(1, "drwxr-xr-x   2 root root 4096 Se"..., 47) = 47
+4086  write(1, "dr-xr-xr-x  11 root root    0 Se"..., 47) = 47
+4086  write(1, "drwxrwxrwt   1 root root 4096 Se"..., 47) = 47
+4086  write(1, "drwxr-xr-x   1 root root 4096 Se"..., 47) = 47
+4086  write(1, "drwxr-xr-x   1 root root 4096 Se"..., 47) = 47
+4086  close(1)                          = 0
+4086  close(2)                          = 0
+4086  exit_group(0)                     = ?
+4086  +++ exited with 0 +++
