@@ -1,0 +1,57 @@
+> create 10 -1
+  [controller PID=60535] IPC=<IPC>
+  [worker PID=60536 TID=6160216] token=1 reactor
+  [worker PID=60536 TID=6160265] token=1 calculator
+  Ok: 60536
+> create 20 -1
+  [worker PID=60537 TID=6160266] token=2 reactor
+  [worker PID=60537 TID=6160269] token=2 calculator
+  Ok: 60537
+> create 30 -1
+  [worker PID=60538 TID=6160270] token=3 reactor
+  [worker PID=60538 TID=6160273] token=3 calculator
+  Ok: 60538
+> create 20 -1
+> create 40 20
+> heartbit 100
+  Error: Already exists
+  Error: Parent not found
+  Ok
+> exec 30 3 1 -2 6
+> exec 10 2 2147483647 2147483647
+  Ok:30: 5
+  Ok:10: 4294967294
+> exec 30 2 1
+> exec 90 1 7
+> ping 30
+  Error:30: Invalid sum arguments
+  Error:90: Not found
+  Ok: 1
+  Heartbit: node 20 is unavailable now
+> ping 20
+  Ok: 0
+> ping 20
+  Ok: 1
+  [controller PID=60535] reaped id=20 PID=60537 signal=9
+  Heartbit: node 20 is unavailable now
+> ping 20
+> exec 20 1 7
+> exec 10 2 6 1
+> exec 30 2 4 -9
+  Ok: 0
+  Error:20: Node is unavailable
+  Ok:10: 7
+  Ok:30: -5
+> remove 10
+  [controller PID=60535] reaped id=10 PID=60536 exit=0
+  Ok
+> exec 30 2 -2147483648 -2147483648
+  Ok:30: -4294967296
+> create 10 -1
+  [worker PID=60539 TID=6160300] token=4 reactor
+  [worker PID=60539 TID=6160303] token=4 calculator
+  Ok: 60539
+> exit
+  [controller PID=60535] reaped id=30 PID=60538 exit=0
+  [controller PID=60535] reaped id=10 PID=60539 exit=0
+PASS: ZeroMQ IPC, heartbeat recovery, SIGKILL, cleanup and EOF

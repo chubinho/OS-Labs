@@ -1,0 +1,5 @@
+Darwin arm64
+Apple clang version 21.0.0 (clang-2100.3.34.2)
+mkdir -p build
+cc -D_POSIX_C_SOURCE=200809L -I<qa> -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror  -pthread src/controller.c src/console.c src/common.c <qa>/libzmq.5.dylib -o build/controller
+cc -D_POSIX_C_SOURCE=200809L -I<qa> -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror  -pthread src/worker.c src/common.c <qa>/libzmq.5.dylib -o build/worker
