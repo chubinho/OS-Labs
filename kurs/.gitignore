@@ -1,0 +1,14 @@
+.DS_Store
+/build*/
+/chat-client
+/chat-server
+/variant23/chat-client
+/variant23/chat-server
+*.o
+*.dSYM/
+~$*
+/report.docx
+/.svace-dir/
+/svace-build.log
+/svace-analyze.log
+/svacer-upload.log

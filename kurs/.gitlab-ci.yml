@@ -1,0 +1,43 @@
+include:
+  - project: 'svace_test/ci-template'
+    ref: main
+    file: '/svace.yml'
+
+variables:
+  SVACE_PROJECT_TYPE: 'make'
+
+svace-analysis:
+  before_script:
+    - |
+      set -e
+      if ! pkg-config --exists 'libzmq >= 4.3' && ! printf '#include <zmq.h>\nint main(void){return zmq_errno();}\n' | gcc -x c - -lzmq -o /dev/null; then
+        deps=$(mktemp -d)
+        trap 'rm -rf "$deps"' EXIT
+        url=https://codeload.github.com/zeromq/libzmq/tar.gz/refs/tags/v4.3.5
+        if [ -f libzmq-4.3.5.tar.gz ]; then
+          cp libzmq-4.3.5.tar.gz "$deps/zmq.tar.gz"
+        elif command -v curl >/dev/null; then
+          curl -fsSL --retry 2 --max-time 90 "$url" -o "$deps/zmq.tar.gz"
+        else
+          wget -T 30 -t 2 -O "$deps/zmq.tar.gz" "$url"
+        fi
+        echo "6c972d1e6a91a0ecd79c3236f04cf0126f2f4dfbbad407d72b4606a7ba93f9c6  $deps/zmq.tar.gz" | sha256sum -c -
+        tar -xzf "$deps/zmq.tar.gz" -C "$deps"
+        cmake -S "$deps/libzmq-4.3.5" -B "$deps/build" \
+          -DCMAKE_INSTALL_PREFIX="$deps/install" -DCMAKE_INSTALL_LIBDIR=lib \
+          -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTS=OFF -DBUILD_STATIC=OFF \
+          -DWITH_PERF_TOOL=OFF -DWITH_DOC=OFF -DWITH_DOCS=OFF -DWITH_TLS=OFF
+        cmake --build "$deps/build" --parallel 4
+        cmake --install "$deps/build"
+        export CPPFLAGS="-I$deps/install/include"
+        export LDFLAGS="-L$deps/install/lib -Wl,-rpath,$deps/install/lib"
+        export PKG_CONFIG_PATH="$deps/install/lib/pkgconfig"
+      fi
+  artifacts:
+    when: always
+    expire_in: 7 days
+    paths:
+      - svace-build.log
+      - svace-analyze.log
+      - svacer-upload.log
+      - .svace-dir/analyze-res/
